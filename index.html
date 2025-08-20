@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="shortcut icon" href="Logos/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(180deg, #372991, #15142b);
+      }
+      .login-container {
+        background: rgba(255, 255, 255, 0.97);
+        padding: 40px 30px 30px 30px;
+        border-radius: 18px;
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        max-width: 350px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .f-11_logo {
+        display: block;
+        margin: 40px auto 20px auto;
+        width: 120px;
+      }
+      .login-title {
+        color: #372991;
+        margin-bottom: 25px;
+        font-size: 2em;
+        font-weight: bold;
+        text-align: center;
+      }
+      .login-input {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 18px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 1em;
+        background: #f6f6ff;
+        transition: border 0.2s;
+      }
+      .login-input:focus {
+        border: 1.5px solid #372991;
+        outline: none;
+        background: #fff;
+      }
+      .login-btn {
+        width: 100%;
+        padding: 13px;
+        background: #372991;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        font-size: 1.1em;
+        font-weight: 600;
+        cursor: pointer;
+        margin-bottom: 15px;
+        transition: background 0.2s;
+      }
+      .login-btn:hover {
+        background: #291f6c;
+      }
+      .login-link {
+        color: #372991;
+        text-decoration: none;
+        font-size: 0.98em;
+        font-weight: 500;
+        margin-top: 5px;
+        transition: color 0.2s;
+      }
+      .login-link:hover {
+        color: #15142b;
+        text-decoration: underline;
+      }
+      @media (max-width: 400px) {
+        .login-container {
+          padding: 25px 10px;
+          max-width: 98vw;
+        }
+        .f-11_logo {
+          width: 80px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <img class="f-11_logo" src="Logos/F-11_Group_color.png" alt="Logo F-11" />
+    <div class="login-container">
+      <div class="login-title">Login</div>
+      <input class="login-input" type="text" placeholder="E-mail" />
+      <input class="login-input" type="password" placeholder="Senha" />
+      <button class="login-btn">Entrar</button>
+      <a class="login-link" href="cadastro.html">Cadastre-se</a>
+    </div>
+  </body>
+</html>
